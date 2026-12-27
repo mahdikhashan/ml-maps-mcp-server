@@ -1,0 +1,18 @@
+[project]
+name = "ml-maps-mcp-server"
+version = "0.1.0"
+description = "MCP server for ML Maps: hybrid search over 197,000 AI/ML papers from 22 venues, with areas, topics and niches"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3,<3", "httpx>=0.27"]
+
+[project.scripts]
+ml-maps-mcp = "ml_maps_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ml_maps_mcp"]
